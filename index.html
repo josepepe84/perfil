@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Rasca y Gana</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="luxury-bg"></div>
+
+    <section class="screen active" id="s-intro">
+        <div class="frame">
+            <h2 class="sub-txt">JUEGO</h2>
+            <h1 class="main-txt">FANTOCHE</h1>
+            <div class="divider"></div>
+            <button class="gold-btn" id="btnStart">Juegar</button>
+        </div>
+    </section>
+
+    <section class="screen" id="s-ticket">
+        <div class="ticket-luxe">
+            <div class="t-inner">
+                <div class="t-top">
+                    <span class="t-tag">Larisa</span>
+                    <span class="t-serial">№ <span id="folio"></span></span>
+                </div>
+                <h1 class="t-title">Te AMO ❤️</h1>
+                <div class="grid-container">
+                    <div class="scratch-grid" id="mainGrid"></div>
+                </div>
+                <div class="t-info">ENCUENTRA A LOS ENAMORADOS</div>
+                <div class="t-bottom">
+                    <div class="barcode" id="barcode"></div>
+                    <span class="t-copy">oda</span>
+                </div>
+            </div>
+        </div>
+        <div id="win-notif" class="notif">¡HABEIS GANADO!</div>
+    </section>
+
+    <section class="screen" id="s-win">
+        <div class="reward-card">
+            <span class="win-icon">💍</span>
+            <h1 class="final-msg">EL PREMIO</h1>
+            <h1 class="gold-title">Ps yo bb</h1>
+            <div class="dedication-box">
+                "Eres la suerte que nunca esperé y el premio que siempre cuidaré"
+            </div>
+            <a href="https://music.apple.com/mx/album/el-afortunado/1818693564?i=1818693571" class="apple-link">Te dedico esta cancion</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

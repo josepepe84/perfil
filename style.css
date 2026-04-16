@@ -1,0 +1,115 @@
+:root {
+    --gold: #c5a059;
+    --dark: #0a0a0a;
+    --cream: #fdfaf5;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    -webkit-tap-highlight-color: transparent; 
+    touch-action: manipulation; 
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden; /* Evita scroll en todo el sitio */
+    position: fixed; /* Bloquea el rebote en iOS */
+}
+
+body {
+    background-color: var(--dark);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.luxury-bg {
+    position: fixed; inset: 0; z-index: -1;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+}
+
+.screen {
+    position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none; transition: 0.8s ease;
+    padding: 15px;
+}
+.screen.active { opacity: 1; pointer-events: all; }
+
+.frame {
+    text-align: center;
+    border: 1px solid var(--gold);
+    padding: 40px 20px;
+    width: 100%;
+    max-width: 320px;
+    background: rgba(255,255,255,0.02);
+    backdrop-filter: blur(10px);
+}
+
+.main-txt { font-family: 'Cinzel', serif; font-size: 2.5rem; letter-spacing: 5px; }
+.sub-txt { font-weight: 200; letter-spacing: 3px; font-size: 0.7rem; }
+
+.gold-btn {
+    background: transparent; border: 1px solid var(--gold); color: var(--gold);
+    padding: 12px 30px; font-size: 0.7rem; letter-spacing: 2px; cursor: pointer;
+    margin-top: 20px;
+}
+
+/* TICKET OPTIMIZADO */
+.ticket-luxe {
+    background: var(--cream);
+    padding: 15px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    border-radius: 4px;
+}
+
+.t-inner { border: 1px solid #d4c5b0; padding: 15px; color: #222; position: relative; }
+
+.t-top { display: flex; justify-content: space-between; font-size: 0.55rem; font-weight: 600; color: #888; margin-bottom: 10px; }
+.t-title { font-family: 'Cinzel', serif; text-align: center; font-size: 1.4rem; margin-bottom: 15px; color: #111; }
+
+.grid-container { background: #eee; padding: 8px; border-radius: 4px; }
+.scratch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+
+.box { 
+    position: relative; 
+    aspect-ratio: 1; 
+    background: white; 
+    border-radius: 2px; 
+    overflow: hidden; 
+    touch-action: none; /* Crucial: impide el scroll mientras se raspa */
+}
+.box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+canvas { position: absolute; inset: 0; cursor: crosshair; z-index: 5; }
+
+.t-info { text-align: center; margin-top: 15px; font-size: 0.65rem; font-weight: 700; color: #a18a68; }
+
+.t-bottom { margin-top: 20px; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px dashed #ccc; padding-top: 10px; }
+.barcode { display: flex; gap: 1px; height: 20px; }
+.barcode div { background: #444; width: 1.2px; }
+.t-copy { font-size: 0.5rem; color: #999; }
+
+/* NOTIFICACIÓN */
+.notif {
+    position: fixed; top: 5%; background: var(--gold); color: black;
+    padding: 8px 20px; font-weight: 700; font-size: 0.7rem; border-radius: 50px;
+    transform: translateY(-100px); transition: 0.4s; z-index: 100;
+}
+.notif.show { transform: translateY(0); }
+
+/* PANTALLA FINAL */
+.reward-card { text-align: center; width: 100%; max-width: 320px; }
+.win-icon { font-size: 2.5rem; margin-bottom: 10px; display: block;}
+.gold-title { font-family: 'Cinzel', serif; font-size: 2rem; }
+.final-msg { letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 20px; }
+.dedication-box { font-style: italic; font-weight: 200; font-size: 0.9rem; border-top: 1px solid var(--gold); padding-top: 15px; }
+.apple-link {
+    display: inline-block; margin-top: 30px; background: #fa243c; color: white;
+    text-decoration: none; padding: 12px 25px; border-radius: 4px; font-size: 0.7rem; font-weight: 600;
+}
